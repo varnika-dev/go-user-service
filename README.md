@@ -196,16 +196,16 @@ make migrate-down
 
 This project demonstrates:
 
-1. **Backend Development**: Building scalable REST APIs and microservices
-2. **Database Design**: Relational database modeling and migrations
-3. **Authentication**: JWT-based security implementation
-4. **Third-party Integration**: Payment gateway and external API integration
-5. **Testing**: Unit testing, integration testing, and mocking
-6. **Performance**: Caching strategies and optimization techniques
-7. **Monitoring**: Application metrics and health monitoring
-8. **DevOps**: Containerization and deployment practices
-9. **Code Quality**: Clean code, documentation, and best practices
-10. **Modern Go**: Latest Go features and community standards
+1. Backend Development**: Building scalable REST APIs and microservices
+2. Database Design**: Relational database modeling and migrations
+3. Authentication**: JWT-based security implementation
+4. Third-party Integration**: Payment gateway and external API integration
+5. Testing**: Unit testing, integration testing, and mocking
+6. Performance**: Caching strategies and optimization techniques
+7. Monitoring**: Application metrics and health monitoring
+8. DevOps**: Containerization and deployment practices
+9. Code Quality**: Clean code, documentation, and best practices
+10. Modern Go**: Latest Go features and community standards
 
 ## 🤝 Contributing
 
@@ -215,10 +215,6 @@ This project demonstrates:
 4. Add tests
 5. Submit a pull request
 
-## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
----
-
-**Perfect for**: Entry-level to mid-level Golang developers looking to understand production-grade backend development, microservices architecture, and modern Go practices.
+Perfect for: Entry-level to mid-level Golang developers looking to understand production-grade backend development, microservices architecture, and modern Go practices.
