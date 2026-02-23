@@ -5,23 +5,23 @@ A comprehensive, production-ready e-commerce backend system built with Go, demon
 ## 🚀 Features
 
 ### Core Services
-- **User Management**: Registration, authentication, profile management
-- **Product Catalog**: CRUD operations for products and categories
-- **Order Management**: Order processing, status tracking, history
-- **Payment Processing**: Stripe integration for secure payments
-- **Inventory Management**: Stock tracking and management
+- User Management: Registration, authentication, profile management
+- Product Catalog: CRUD operations for products and categories
+- Order Management: Order processing, status tracking, history
+- Payment Processing: Stripe integration for secure payments
+- Inventory Management: Stock tracking and management
 
 ### Technical Features
-- **RESTful APIs**: Clean, well-documented REST endpoints
-- **gRPC Services**: High-performance inter-service communication
-- **JWT Authentication**: Secure token-based authentication
-- **Database Integration**: PostgreSQL with migrations
-- **Redis Caching**: Performance optimization
-- **Third-party APIs**: Payment gateway integration
-- **Middleware**: Logging, CORS, rate limiting, authentication
-- **Testing**: Comprehensive unit and integration tests
-- **Monitoring**: Prometheus metrics and health checks
-- **Documentation**: Swagger/OpenAPI documentation
+- RESTful APIs: Clean, well-documented REST endpoints
+- gRPC Services: High-performance inter-service communication
+- JWT Authentication: Secure token-based authentication
+- Database Integration: PostgreSQL with migrations
+- Redis Caching: Performance optimization
+- Third-party APIs: Payment gateway integration
+- Middleware: Logging, CORS, rate limiting, authentication
+- Testing: Comprehensive unit and integration tests
+- Monitoring: Prometheus metrics and health checks
+- Documentation: Swagger/OpenAPI documentation
 
 ## 🏗️ Architecture
 
@@ -46,18 +46,18 @@ A comprehensive, production-ready e-commerce backend system built with Go, demon
 
 ## 🛠️ Technology Stack
 
-- **Language**: Go 1.21+
-- **Web Framework**: Gin
-- **Database**: PostgreSQL
-- **Cache**: Redis
-- **Authentication**: JWT
-- **Payment**: Stripe API
-- **Communication**: gRPC, REST
-- **Monitoring**: Prometheus
-- **Documentation**: Swagger
-- **Testing**: Testify
-- **Containerization**: Docker
-- **Migration**: golang-migrate
+- Language: Go 1.21+
+- Web Framework: Gin
+- Database: PostgreSQL
+- Cache: Redis
+- Authentication: JWT
+- Payment: Stripe API
+- Communication: gRPC, REST
+- Monitoring: Prometheus
+- Documentation: Swagger
+- Testing: Testify
+- Containerization: Docker
+- Migration: golang-migrate
 
 ## 📁 Project Structure
 
@@ -98,29 +98,29 @@ ecommerce-backend/
 
 ### Installation
 
-1. **Clone the repository**
+1. Clone the repository**
 ```bash
 git clone <repository-url>
 cd ecommerce-backend
 ```
 
-2. **Install dependencies**
+2. Install dependencies**
 ```bash
 go mod download
 ```
 
-3. **Set up environment variables**
+3. Set up environment variables**
 ```bash
 cp .env.example .env
 # Edit .env with your configuration
 ```
 
-4. **Run database migrations**
+4. Run database migrations**
 ```bash
 make migrate-up
 ```
 
-5. **Start the services**
+5. Start the services**
 ```bash
 # Start all services
 make run-all
@@ -152,9 +152,9 @@ make test-integration
 
 ## 📊 Monitoring
 
-- **Health Check**: `GET /health`
-- **Metrics**: `GET /metrics` (Prometheus format)
-- **Ready Check**: `GET /ready`
+- Health Check: `GET /health`
+- Metrics: `GET /metrics` (Prometheus format)
+- Ready Check: `GET /ready`
 
 ## 🐳 Docker
 
@@ -196,16 +196,16 @@ make migrate-down
 
 This project demonstrates:
 
-1. Backend Development**: Building scalable REST APIs and microservices
-2. Database Design**: Relational database modeling and migrations
-3. Authentication**: JWT-based security implementation
-4. Third-party Integration**: Payment gateway and external API integration
-5. Testing**: Unit testing, integration testing, and mocking
-6. Performance**: Caching strategies and optimization techniques
-7. Monitoring**: Application metrics and health monitoring
-8. DevOps**: Containerization and deployment practices
-9. Code Quality**: Clean code, documentation, and best practices
-10. Modern Go**: Latest Go features and community standards
+1. Backend Development: Building scalable REST APIs and microservices
+2. Database Design: Relational database modeling and migrations
+3. Authentication: JWT-based security implementation
+4. Third-party Integration: Payment gateway and external API integration
+5. Testing: Unit testing, integration testing, and mocking
+6. Performance: Caching strategies and optimization techniques
+7. Monitoring: Application metrics and health monitoring
+8. DevOps: Containerization and deployment practices
+9. Code Quality: Clean code, documentation, and best practices
+10. Modern Go: Latest Go features and community standards
 
 ## 🤝 Contributing
 
